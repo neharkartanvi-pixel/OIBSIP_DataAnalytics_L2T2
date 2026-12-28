@@ -1,6 +1,6 @@
 # 🍷 Wine Quality Prediction — Multi-Class Classification
 
-> **Oasis Infobyte (OIBSIP)** · Data Science Internship · Level 2, Task 2
+> **Oasis Infobyte (OIBSIP)** · Data Analytics Internship · Level 2, Task 2
 
 ### 🎯 Objective
 Train and compare multiple classification models to predict wine quality tiers from physicochemical properties (acidity, sulphates, alcohol, etc.) using `WineQT.csv`.
